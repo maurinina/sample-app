@@ -5,6 +5,7 @@ from flask import render_template
 
 sample = Flask(__name__)
 
+
 @sample.route("/")
 def main():
     return render_template("index.html")
